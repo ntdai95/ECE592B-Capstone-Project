@@ -325,5 +325,7 @@ the feature-set comparison is like for like, and both are produced in one run by
 ## Dataset
 
 Canadian Institute for Cybersecurity, **CIC IoT-DIAD 2024**.
-~196,000 flows after preprocessing, ~3% attack. Classes: benign, brute force,
+~206,000 flows after preprocessing, ~3% attack, split 60/20/20. A label-free
+IsolationForest then dropped 6,180 training rows, leaving 199,820 modelled
+(train 117,420 + val 41,200 + test 41,200). Classes: benign, brute force,
 DDoS-HTTP Flood, DNS spoofing, DoS-HTTP Flood, XSS.
