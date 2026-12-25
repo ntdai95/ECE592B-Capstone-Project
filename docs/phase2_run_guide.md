@@ -93,7 +93,7 @@ Models: `deep_svdd`, `anomal_e`, `fusion` (`--models all` runs all three; fusion
 combines `anomal_e` + `deep_svdd`).
 
 Key flags (`run_phase2.py`): `--feature-set {normalized,for_data}`,
-`--models <names…|all>`, `--seeds <ints>`, `--quick <N>`,
+`--models <names...|all>`, `--seeds <ints>`, `--quick <N>`,
 `--strategy {recall_first,fpr_capped,youden}`,
 `--scaler {quantile,robust,standard,log_standard,none}`,
 `--no-figures`, `--no-tuned`.
