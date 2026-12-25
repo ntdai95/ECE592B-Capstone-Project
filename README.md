@@ -86,7 +86,7 @@ first is not the model's ranking but its calibration.
 ## The capture-session caveat
 
 Benign traffic in IoT-DIAD was recorded only on 2022-10-07/08, while each attack
-class occupies its own separate capture days. A model can therefore score well by recognising the capture session instead of the attack. The FPR blowout below is
+class occupies its own separate capture days. A model can therefore score well by recognizing the capture session instead of the attack. The FPR blowout below is
 the direct evidence: the same threshold that holds 1% FPR on one benign day costs
 25 to 29% on another.
 
@@ -124,7 +124,7 @@ serious failure: the model still ranks attacks above benign, but the threshold
 that bought 1% FPR on one day costs 25 to 29% on the next.
 
 Even the random-split result must not be reported alone; the session-disjoint
-result is the stronger test of generalisation.
+result is the stronger test of generalization.
 
 ---
 
@@ -180,7 +180,7 @@ the columns carry signal, but it is signal a strong learner already recovers fro
 the flow and context features on its own.
 
 **The operating point follows Neyman–Pearson with a Clopper–Pearson allowance.** The brief fixes
-FPR ≤ 1% as a hard constraint, so the threshold maximises recall subject to that
+FPR ≤ 1% as a hard constraint, so the threshold maximizes recall subject to that
 constraint (`evaluation.py`). The permitted false-positive count is the largest
 whose Clopper–Pearson 99% upper bound still sits inside 1%, so the budget holds on
 test, not only on the validation sample it was tuned on.
